@@ -18,7 +18,19 @@
 ### Up close
 
 <a href="https://github.com/kin-xu1-k7/Duplix"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=0&r=Duplix&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=0&r=Duplix&mode=dark&v=2026-11-11" width="49%" alt="Duplix: A backend file deduplication pipeline built with Java, Spring Boot, PostgreSQL and SHA-256 hashing." /></picture></a> <a href="https://github.com/kin-xu1-k7/Idemora"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=1&r=Idemora&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=1&r=Idemora&mode=dark&v=2026-11-11" width="49%" alt="Idemora: A retry-safe issue service built with Java and Spring Boot." /></picture></a>
-<a href="https://github.com/kin-xu1-k7/Fluxion"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=2&r=Fluxion&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=2&r=Fluxion&mode=dark&v=2026-11-11" width="49%" alt="Fluxion: A Java-based rate limiter supporting Sliding Window and Token Bucket algorithms with Redis-backed distributed enforcement." /></picture></a> <a href="https://github.com/kin-xu1-k7/Orbit"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=3&r=Orbit&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=3&r=Orbit&mode=dark&v=2026-11-11" width="49%" alt="Orbit: A scientific calculator built with React and a standalone Java calculation engine." /></picture></a>
+<a href="https://github.com/kin-xu1-k7/Fluxion"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=2&r=Fluxion&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=2&r=Fluxion&mode=dark&v=2026-11-11" width="49%" alt="Fluxion: A Java-based rate limiter supporting Sliding Window and Token Bucket algorithms with Redis-backed distributed enforcement." /></picture></a> <a href="https://github.com/kin-xu1-k7/Silhouette">
+  <picture>
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=3&r=Silhouette&mode=light&v=2026-11-11"
+    />
+    <img
+      src="https://www.gitskins.com/api/section/map-card?username=kin-xu1-k7&i=3&r=Silhouette&mode=dark&v=2026-11-11"
+      width="49%"
+      alt="Silhouette: An interactive personal portfolio featuring projects, coding activity, photography, and artwork."
+    />
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=kin-xu1-k7&mode=light&v=2026-11-11" />
